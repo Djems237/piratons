@@ -1,0 +1,6 @@
+{
+  "name": "Piratons Ensemble",
+  "description": "Un restaurant gastronomique immersif au style cyber-technologique, repaire incontournable des passionnés de la tech et hackers éthiques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
